@@ -2,8 +2,11 @@
 window.INNOVATOR_DATA = {
   model: "Innovator",
   variant: "MergeMix 500k SFT · ckpt-488",
-  // Fill in the publication URLs when the paper and model are available.
-  links: { paper: "", huggingFace: "" },
+  // Publication links for the technical report PDF and Hugging Face model repository.
+  links: {
+    paper: "assets/InnovatorVL-v2-Technique-Report.pdf",
+    huggingFace: "https://huggingface.co/InnovatorLab/InnovatorVL-v2"
+  },
   source: {
     "url": "https://scnfed7y9q7p.feishu.cn/wiki/QXfpwaKEyi7H1hkhFwscFL0bnHb?fromScene=spaceOverview&sheet=RAG5Fk",
     "title": "实验结果",

@@ -403,10 +403,12 @@
       const url = data.links[key].trim();
       if (url) {
         link.href = url;
+        link.removeAttribute("role");
         link.removeAttribute("aria-disabled");
         link.removeAttribute("title");
       } else {
         link.removeAttribute("href");
+        link.setAttribute("role", "link");
         link.setAttribute("aria-disabled", "true");
         link.title = t("resourcePending", { resource: label });
       }
