@@ -5,7 +5,7 @@
     zh: {
       skip: "跳至主要内容", mainNav: "主导航", mobileNav: "移动导航", openMenu: "打开导航", closeMenu: "关闭导航",
       navOverview: "模型概览", navBenchmarks: "评测结果", navDemos: "真实案例", explore: "探索 Demo",
-      metaDescription: "Innovator 科学多模态大模型：探索科学理解、跨学科分析，查看模型评测对比。",
+      metaDescription: "InnovatorVL-v2 科学多模态大模型：探索科学理解、跨学科分析，查看模型评测对比。",
       resourceLinks: "论文与模型资源", resourceSoon: "敬请期待", resourcePending: "{resource} 链接待发布",
       heroLine1: "让智能，", heroLine2: "探索科学的边界。",
       heroDescription: "连接视觉、语言与科学知识。\n从理解一个结构，到探索一个未知。",
@@ -18,14 +18,14 @@
       sourceRecords: "完整评测结果", benchmarkFilters: "选择评测基准", ours: "本模型", selectedBenchmarks: "精选评测",
       benchmarkHint: "点击不同评测，查看对应的模型对比。", comparisonNotes: "评测口径说明", scorePoints: "分", comparisonReference: "较 {model}",
       chartScale: "评测分数 · 越高越好", unreported: "未报告",
-      chartAnnouncement: "已显示 {benchmark}，Innovator 得分 {score}，共 {models} 个模型配置。",
-      questions: "FROM EVALUATION TO EVIDENCE", demosLine1: "聚焦细节，", demosLine2: "看见答案浮现。", demosDescription: "展示 Innovator 在科学理解与通用视觉中的多模态能力。",
+      chartAnnouncement: "已显示 {benchmark}，InnovatorVL-v2 得分 {score}，共 {models} 个模型配置。",
+      questions: "FROM EVALUATION TO EVIDENCE", demosLine1: "聚焦细节，", demosLine2: "看见答案浮现。", demosDescription: "展示 InnovatorVL-v2 在科学理解与通用视觉中的多模态能力。",
       examplePreviews: "{count} 个案例 · 视觉导览", demoFilters: "案例领域",
       closePreview: "关闭原图", scoreAria: "原始记录分数：{score}", noScoreAria: "暂无评测分数",
       visualWalkthrough: "视觉导览",
       viewEvidence: "查看完整回答与验证依据", visualLabel: "基于真实评测案例编排的聚焦与高亮动画",
       caseComplete: "{title}导览结束。原始回答：{answer}。可展开验证依据。",
-      modelSelection: "Innovator 选择 {answer}",
+      modelSelection: "InnovatorVL-v2 选择 {answer}",
       casePicker: "选择评测案例",
       selectedConfiguration: "模型表现",
       selectionBasis: "{metric} 涵盖 {count} 项通用任务。科学能力见下方案例。",
@@ -59,7 +59,7 @@
     en: {
       skip: "Skip to main content", mainNav: "Main navigation", mobileNav: "Mobile navigation", openMenu: "Open navigation", closeMenu: "Close navigation",
       navOverview: "Overview", navBenchmarks: "Benchmarks", navDemos: "Recorded cases", explore: "Explore demos",
-      metaDescription: "Innovator multimodal AI for science: explore scientific understanding, cross-disciplinary analysis, and benchmark comparisons.",
+      metaDescription: "InnovatorVL-v2 multimodal AI for science: explore scientific understanding, cross-disciplinary analysis, and benchmark comparisons.",
       resourceLinks: "Paper and model resources", resourceSoon: "Coming soon", resourcePending: "{resource} link coming soon",
       heroLine1: "Intelligence,", heroLine2: "beyond the known.",
       heroDescription: "Connecting vision, language and scientific knowledge.\nFrom understanding a structure to exploring the unknown.",
@@ -72,14 +72,14 @@
       sourceRecords: "Full benchmark results", benchmarkFilters: "Choose a benchmark", ours: "OURS", selectedBenchmarks: "SELECTED BENCHMARKS",
       benchmarkHint: "Select a benchmark to compare models.", comparisonNotes: "Evaluation notes", scorePoints: "pts", comparisonReference: "vs {model}",
       chartScale: "BENCHMARK SCORE · HIGHER IS BETTER", unreported: "Unreported",
-      chartAnnouncement: "Showing {benchmark}. Innovator scores {score}. Comparing {models} model configurations.",
-      questions: "FROM EVALUATION TO EVIDENCE", demosLine1: "Follow the details.", demosLine2: "Watch the answer emerge.", demosDescription: "Explore Innovator’s multimodal capabilities across scientific understanding and visual reasoning.",
+      chartAnnouncement: "Showing {benchmark}. InnovatorVL-v2 scores {score}. Comparing {models} model configurations.",
+      questions: "FROM EVALUATION TO EVIDENCE", demosLine1: "Follow the details.", demosLine2: "Watch the answer emerge.", demosDescription: "Explore InnovatorVL-v2’s multimodal capabilities across scientific understanding and visual reasoning.",
       examplePreviews: "{count} CASES · VISUAL STORIES", demoFilters: "Case categories",
       closePreview: "Close image", scoreAria: "Original recorded score: {score}", noScoreAria: "No evaluation score reported",
       visualWalkthrough: "VISUAL WALKTHROUGH",
       viewEvidence: "Read the complete answer and verification", visualLabel: "Authored focus and highlight animation of a recorded evaluation case",
       caseComplete: "{title} walkthrough complete. Recorded answer: {answer}. Verification can now be expanded.",
-      modelSelection: "Innovator selected {answer}",
+      modelSelection: "InnovatorVL-v2 selected {answer}",
       casePicker: "Choose an evaluation example",
       selectedConfiguration: "MODEL PERFORMANCE",
       selectionBasis: "{metric} covers {count} general tasks. Explore scientific capabilities in the cases below.",
@@ -418,14 +418,14 @@
   function setLanguage(nextLanguage) {
     language = nextLanguage;
     document.documentElement.lang = language === "zh" ? "zh-CN" : "en";
-    document.title = language === "zh" ? "INNOVATOR · 科学多模态大模型" : "INNOVATOR · Scientific Multimodal AI";
+    document.title = language === "zh" ? "InnovatorVL-v2 · 科学多模态大模型" : "InnovatorVL-v2 · Scientific Multimodal AI";
     document.querySelector('meta[name="description"]').content = t("metaDescription");
     document.querySelectorAll("[data-i18n]").forEach((element) => {
       const text = t(element.dataset.i18n, { count: data.caseStudies.length });
       element.replaceChildren(...text.split("\n").flatMap((line, i) => i ? [document.createElement("br"), document.createTextNode(line)] : [document.createTextNode(line)]));
     });
     document.querySelectorAll("[data-i18n-aria]").forEach((element) => element.setAttribute("aria-label", t(element.dataset.i18nAria)));
-    document.querySelector(".brand").setAttribute("aria-label", language === "zh" ? "Innovator 首页" : "Innovator home");
+    document.querySelector(".brand").setAttribute("aria-label", language === "zh" ? "InnovatorVL-v2 首页" : "InnovatorVL-v2 home");
     const languageButton = document.getElementById("language-toggle");
     languageButton.innerHTML = `${language === "zh" ? "EN" : "中文"} <span aria-hidden="true">↗</span>`;
     languageButton.setAttribute("aria-label", language === "zh" ? "Switch to English" : "切换至中文");

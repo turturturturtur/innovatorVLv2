@@ -1,6 +1,6 @@
-# Innovator VL v2 · 能力展示页
+# InnovatorVL-v2 · 能力展示页
 
-面向科学与工业多模态大模型 Innovator 的静态展示网页：呈现模型优势、实验结果与解决的问题，以及重要 benchmark 上与其他模型的对比。无需模型服务、API Key、依赖安装或构建步骤，所有交互在浏览器完成。
+面向科学探索的多模态大模型 InnovatorVL-v2 的静态展示网页：呈现模型优势、实验结果与解决的问题，以及重要 benchmark 上与其他模型的对比。无需模型服务、API Key、依赖安装或构建步骤，所有交互在浏览器完成。
 
 线上地址：<https://turturturturtur.github.io/innovatorVLv2/>
 

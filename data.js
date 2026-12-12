@@ -1,6 +1,6 @@
 /* Static evaluation snapshot. See docs/EVALUATION.md for selection and provenance. */
 window.INNOVATOR_DATA = {
-  model: "Innovator",
+  model: "InnovatorVL-v2",
   variant: "MergeMix 500k SFT · ckpt-488",
   // Publication links for the technical report PDF and Hugging Face model repository.
   links: {
@@ -22,8 +22,8 @@ window.INNOVATOR_DATA = {
     "selectionRange": "Z18:Z79",
     "selectionFormula": "=AVERAGE(I67:X67)",
     "note": {
-      "zh": "来源：飞书「实验结果」→ Qwen3.5，revision 1177，读取于 2026-10-05。Innovator 的 33 项结果均来自第 67 行：Qwen3.5-9B-Base / MergeMix 500k SFT / checkpoint-488，按第 18–79 行 AVG.General 最高值选取。5 条外部基线来自第 5–8、10 行，保留各自版本；按用户 2026-11-06 要求，第 9 行 Qwen3.5-9B-Official 与第 11 行 Qwen3.5-9B-Base 不再在页面展示，其原始分数留档于 docs/EVALUATION.md。不包含 Innovator V1。",
-      "en": "Source: Feishu “Experimental Results”, Qwen3.5, revision 1177, accessed 2026-10-05. All 33 Innovator results use row 67: Qwen3.5-9B-Base / MergeMix 500k SFT / checkpoint-488, selected by the highest AVG.General across rows 18–79. Five external baselines come from rows 5–8 and 10 with their versions preserved. Per the user's 2026-11-06 request, row 9 (Qwen3.5-9B-Official) and row 11 (Qwen3.5-9B-Base) are no longer shown on the page; their reported scores are archived in docs/EVALUATION.md. Innovator V1 is excluded."
+      "zh": "来源：飞书「实验结果」→ Qwen3.5，revision 1177，读取于 2026-10-05。InnovatorVL-v2 的 33 项结果均来自第 67 行：Qwen3.5-9B-Base / MergeMix 500k SFT / checkpoint-488，按第 18–79 行 AVG.General 最高值选取。5 条外部基线来自第 5–8、10 行，保留各自版本；按用户 2026-11-06 要求，第 9 行 Qwen3.5-9B-Official 与第 11 行 Qwen3.5-9B-Base 不再在页面展示，其原始分数留档于 docs/EVALUATION.md。不包含 Innovator V1。",
+      "en": "Source: Feishu “Experimental Results”, Qwen3.5, revision 1177, accessed 2026-10-05. All 33 InnovatorVL-v2 results use row 67: Qwen3.5-9B-Base / MergeMix 500k SFT / checkpoint-488, selected by the highest AVG.General across rows 18–79. Five external baselines come from rows 5–8 and 10 with their versions preserved. Per the user's 2026-11-06 request, row 9 (Qwen3.5-9B-Official) and row 11 (Qwen3.5-9B-Base) are no longer shown on the page; their reported scores are archived in docs/EVALUATION.md. Innovator V1 is excluded."
     }
   },
   aggregates: [
@@ -103,8 +103,8 @@ window.INNOVATOR_DATA = {
       "en": "SFE-en is the original task name; this run includes English and Chinese items, so the score is a mixed-task aggregate rather than an English-only accuracy. SimpleVQA uses an A/B/C three-way F-score; the full evaluation settings of the compared baselines are unknown, so no matched-setting superiority is claimed."
     },
     {
-      "zh": "精选展示 MolParse、OpenRxn、ProteinLMBench、MME-RealWorld、AI2D、SFE-en、EMVista 和 SimpleVQA。Innovator 的分数均来自同一个已选定实验；这些结果不代表全部评测或总体排名。可查看完整评测结果。",
-      "en": "This selection features MolParse, OpenRxn, ProteinLMBench, MME-RealWorld, AI2D, SFE-en, EMVista and SimpleVQA. All Innovator scores come from the same selected experiment; these results do not represent every benchmark or an overall ranking. See the full benchmark results for complete coverage."
+      "zh": "精选展示 MolParse、OpenRxn、ProteinLMBench、MME-RealWorld、AI2D、SFE-en、EMVista 和 SimpleVQA。InnovatorVL-v2 的分数均来自同一个已选定实验；这些结果不代表全部评测或总体排名。可查看完整评测结果。",
+      "en": "This selection features MolParse, OpenRxn, ProteinLMBench, MME-RealWorld, AI2D, SFE-en, EMVista and SimpleVQA. All InnovatorVL-v2 scores come from the same selected experiment; these results do not represent every benchmark or an overall ranking. See the full benchmark results for complete coverage."
     },
     {
       "zh": "MolParse、OpenRxn、ProteinLMBench、AI2D 与 SimpleVQA 的差值参照 Qwen3.5-9B；MME-RealWorld 与 SFE-en 参照该项已报告分数最高的外部基线 Qwen3-VL-8B，EMVista 参照 InternVL3.5-8B。未报告不等于零分。差值表示评测分数之差，不是相对百分比。",
